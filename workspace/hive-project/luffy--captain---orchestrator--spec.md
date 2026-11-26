@@ -1,0 +1,1 @@
+Ahoy! I received your instruction: "You have new hive inbox message(s) — read your inbox, act on them now, and move handled ones to inbox/.done/. Act autonomously; only message god if you genuinely need a decision.". Standing by for deployment.

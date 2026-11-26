@@ -1,0 +1,145 @@
+/* ══════════════════════════════════════════════════════════════
+   AGENTHIVE — Design tokens v0.1.0
+   Cyberpunk Neon Theme (Dark Obsidian + Electric Cyan & Purple)
+   ══════════════════════════════════════════════════════════════ */
+:root {
+  /* Base — Deep Cyber Void */
+  --cth-cream-50: #080C14;
+  --cth-cream-100: #0D1527;
+  --cth-cream-200: #141E36;
+  --cth-cream-300: #1E2C4D;
+  --cth-paper-100: #0F192E;
+  --cth-paper-200: #17233E;
+
+  /* Ink — Holographic Cyan & High-Contrast Text */
+  --cth-ink-900: #00F0FF;
+  --cth-ink-700: #E2E8F0;
+  --cth-ink-500: #8FA3C7;
+  --cth-ink-300: #4B638B;
+  --cth-ink-100: #1E2D4E;
+
+  /* Accents — Cyberpunk Neon */
+  --cth-coral: #FF0055;
+  --cth-coral-light: #3B0817;
+  --cth-mint: #00FF9D;
+  --cth-mint-light: #063622;
+  --cth-sky: #00F0FF;
+  --cth-sky-light: #053447;
+  --cth-lemon: #FFE600;
+  --cth-lemon-light: #383204;
+  --cth-lilac: #BD00FF;
+  --cth-lilac-light: #2C0740;
+  --cth-peach: #FF7700;
+  --cth-peach-light: #3D1B04;
+
+  /* AgentHive brand accent */
+  --cth-panda-green: #00FF9D;
+  --cth-panda-green-light: #063622;
+  --cth-panda-black: #080C14;
+  --cth-panda-accent: #00F0FF;
+
+  /* Status */
+  --cth-status-idle: #64748B;
+  --cth-status-thinking: #00F0FF;
+  --cth-status-working: #FFE600;
+  --cth-status-waiting: #38BDF8;
+  --cth-status-blocked: #FF0055;
+  --cth-status-success: #00FF9D;
+  --cth-status-ghost: #475569;
+  --cth-status-compacting: #BD00FF;
+  --cth-status-looping: #FF7700;
+  --cth-status-typing: #FFE600;
+
+  /* Spacing */
+  --cth-space-0: 0px;
+  --cth-space-1: 4px;
+  --cth-space-2: 8px;
+  --cth-space-3: 12px;
+  --cth-space-4: 16px;
+  --cth-space-5: 24px;
+  --cth-space-6: 32px;
+  --cth-space-7: 48px;
+  --cth-space-8: 64px;
+
+  /* Type */
+  --cth-font-display: "Press Start 2P", monospace;
+  --cth-font-ui: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --cth-font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* Type scale */
+  --cth-text-display-lg: 16px;
+  --cth-text-display-md: 12px;
+  --cth-text-display-sm: 8px;
+  --cth-text-body-lg: 16px;
+  --cth-text-body-md: 14px;
+  --cth-text-body-sm: 13px;
+  --cth-text-mono-md: 14px;
+  --cth-text-mono-sm: 13px;
+
+  /* Line heights */
+  --cth-lh-display-lg: 24px;
+  --cth-lh-display-md: 20px;
+  --cth-lh-display-sm: 12px;
+  --cth-lh-body-lg: 24px;
+  --cth-lh-body-md: 20px;
+  --cth-lh-body-sm: 18px;
+  --cth-lh-mono: 20px;
+
+  /* Shadow */
+  --cth-shadow-hard: 4px 4px 0 rgba(0, 0, 0, 0.7);
+
+  /* Panel borders */
+  --cth-panel-border: inset 0 0 0 1px #1E2C4D;
+  --cth-on-accent: #080C14;
+  --cth-panel-border-inset: inset 0 0 0 1px #141E36;
+  --cth-panel-border-terminal: inset 0 0 0 1px #1E2C4D;
+  --cth-panel-border-dialog: inset 0 0 0 1px rgba(0, 240, 255, 0.4);
+}
+
+/* Dark theme — Cyberpunk Ultraviolet Night */
+:root[data-cth-theme='dark'] {
+  --cth-cream-50: #05080F;
+  --cth-cream-100: #0A0F1D;
+  --cth-cream-200: #10182C;
+  --cth-cream-300: #18233F;
+  --cth-paper-100: #0C1324;
+  --cth-paper-200: #131C35;
+
+  --cth-ink-900: #00F0FF;
+  --cth-ink-700: #F1F5F9;
+  --cth-ink-500: #94A3B8;
+  --cth-ink-300: #546B96;
+  --cth-ink-100: #18233F;
+
+  --cth-coral: #FF0055;
+  --cth-mint: #00FF9D;
+  --cth-sky: #00F0FF;
+  --cth-lemon: #FFE600;
+  --cth-lilac: #BD00FF;
+  --cth-peach: #FF7700;
+
+  --cth-coral-light: #3B0817;
+  --cth-mint-light: #063622;
+  --cth-sky-light: #053447;
+  --cth-lemon-light: #383204;
+  --cth-lilac-light: #2C0740;
+  --cth-peach-light: #3D1B04;
+
+  --cth-panda-green: #00FF9D;
+  --cth-panda-green-light: #063622;
+  --cth-panda-accent: #00F0FF;
+
+  --cth-status-idle: #64748B;
+  --cth-status-thinking: #00F0FF;
+  --cth-status-working: #FFE600;
+  --cth-status-waiting: #38BDF8;
+  --cth-status-blocked: #FF0055;
+  --cth-status-success: #00FF9D;
+  --cth-status-ghost: #475569;
+  --cth-status-compacting: #BD00FF;
+  --cth-status-looping: #FF7700;
+  --cth-status-typing: #FFE600;
+
+  --cth-shadow-hard: 4px 4px 0 rgba(0, 0, 0, 0.85);
+  --cth-on-accent: #05080F;
+}
